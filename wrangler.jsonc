@@ -1,8 +1,8 @@
+// Production deployment: gitxbuy (buy.nodesudo.pro)
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "cffk",
+  "name": "gitxbuy",
   "compatibility_date": "2026-03-12",
-  "keep_vars": true,
   "main": "vike:server-entry",
   "send_email": [
     {
@@ -13,7 +13,7 @@
     {
       "binding": "DB",
       "database_name": "cffk_db",
-      "migrations_dir": "database/migrations",
+      "migrations_dir": "database/migrations","database_id": "6cabbc6d-fd97-4daf-b643-491888bfd4f5",
       // "database_id": "6ccaa772-9379-494a-8548-7a1bb74e30da" // 一键部署必须注释/
     }
   ],
